@@ -6,8 +6,10 @@
 
 2. Explain how hashing verifies data integrity using non-technical terms.
 
-* hashing, verifies data integrity by using a specific key with certain markers to let you know that the file has not been tampered with.
+* Hashing verifies data integrity by using a specific key with certain markers to let you know that the file has not been tampered with.
 
 3. How is hashing and encryption different?
 
-* encryption is like having the pieces to the puzzle and you need to put them together but hashing is like putting multiple fruit in a blender and blending it up. You can never get the whole fruit again but you can break apart the pieces of the puzzle and put it back together.
+* Encryption is like having the pieces to the puzzle and you need to put them together but hashing is like putting multiple fruit in a blender and blending it up. You can never get the whole fruit again but you can break apart the pieces of the puzzle and put it back together.
+
+[CIA Triad](https://www.jscape.com/blog/implementing-the-cia-triad-when-transferring-files-through-the-internet)
