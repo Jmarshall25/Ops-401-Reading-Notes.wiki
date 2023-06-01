@@ -2,7 +2,7 @@
 
 1.  How are Threat Hunting and Pentesting different?
 
-* Threat hunting is an active process of searching for potential threatswhile pentesting is a simulated attack to identify vulnerabilities and weaknesses.
+* Threat hunting is an active process of searching for potential threats while pentesting is a simulated attack to identify vulnerabilities and weaknesses.
 
 2. What is the primary objective of Threat Hunting?
 
